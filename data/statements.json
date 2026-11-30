@@ -1,5 +1,161 @@
 [
   {
+    "id": "SPEECH/26/2633",
+    "title": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633",
+    "date": "2026-11-30",
+    "type": "Speech",
+    "speaker": "Commissioner Šefčovič",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2632",
+    "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632",
+    "date": "2026-11-30",
+    "type": "Speech",
+    "speaker": "Commissioner Kubilius",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "MEX/26/2625",
+    "title": "Daily News 30 / 11 / 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
+    "date": "2026-11-30",
+    "type": "Daily news",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2622",
+    "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission partially greenlighted Spain's seventh and final payment request for €25.9 billion, under the  Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU."
+  },
+  {
+    "id": "IP/26/2621",
+    "title": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission partially greenlighted Romania's sixth and final payment request for €6 billion under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU."
+  },
+  {
+    "id": "IP/26/2620",
+    "title": "Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission partially greenlighted Slovakia's ninth and final payment request for €647 million under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU."
+  },
+  {
+    "id": "IP/26/2619",
+    "title": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the Commission greenlighted Italy's tenth and final payment request for €28.4 billion under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU."
+  },
+  {
+    "id": "STATEMENT/26/2618",
+    "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+    "date": "2026-11-30",
+    "type": "Statement",
+    "speaker": "President von der Leyen with Jim Hagemann Snabe, Special Envoy",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2617",
+    "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to drive growth and competitiveness."
+  },
+  {
+    "id": "IP/26/2616",
+    "title": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act"
+  },
+  {
+    "id": "IP/26/2608",
+    "title": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission approved, under EU State aid rules, a Dutch scheme of up to €500 million to support innovative scale-ups."
+  },
+  {
+    "id": "IP/26/2607",
+    "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
+    "date": "2026-11-30",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission has approved a €5.5 billion Finnish tax credit scheme to support clean industrial investments in line with the objectives of the Clean Industrial Deal."
+  },
+  {
     "id": "IP/26/2604",
     "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
