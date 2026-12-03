@@ -1,5 +1,278 @@
 [
   {
+    "id": "SPEECH/26/2672",
+    "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672",
+    "date": "2026-12-02",
+    "type": "Speech",
+    "speaker": "Commissioner Várhelyi",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "STATEMENT/26/2671",
+    "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+    "date": "2026-12-02",
+    "type": "Statement",
+    "speaker": "President von der Leyen",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2667",
+    "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
+    "date": "2026-12-02",
+    "type": "Speech",
+    "speaker": "Commissioner Zaharieva",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2666",
+    "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2666",
+    "date": "2026-12-02",
+    "type": "Speech",
+    "speaker": "Commissioner Lahbib",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Middle East & North Africa"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2665",
+    "title": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "One year after launching the EU Agenda for Cities, Executive Vice-President for Cohesion and Reforms Raffaele Fitto hosts today a high-level event with urban leaders and EU and international partners to take stock of progress and set the ne"
+  },
+  {
+    "id": "IP/26/2664",
+    "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Middle East & North Africa"
+    ],
+    "summary": "The European Commission is allocating €93 million to support millions of people in Yemen facing hunger, displacement and diseases. The ongoing conflict has displaced more than 250,000 since September 2026. The 2027 funding will provide life"
+  },
+  {
+    "id": "MEX/26/2662",
+    "title": "Daily News 02 / 12 / 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2662",
+    "date": "2026-12-02",
+    "type": "Daily news",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2660",
+    "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission has selected 37 proposals under the Global Gateway Early-Stage Investment Mechanism (ESIM), a pilot initiative to mobilise European private sector know-how to help prepare high-quality, bankable infrastructure projec"
+  },
+  {
+    "id": "IP/26/2657",
+    "title": "Commission adopts first action plan to support women in research, innovation and startups",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission adopted its first-ever Action Plan for Women in Research, Innovation and Startups, launching a new EU-wide push to close persistent gender gaps in these careers and help more women turn ideas into inventions, "
+  },
+  {
+    "id": "QANDA/26/2600",
+    "title": "Questions and answers on the European Strategy for Fusion Leadership",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2600",
+    "date": "2026-12-02",
+    "type": "Questions and answers",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Why is the European Commission putting forward a strategy on fusion energy?"
+  },
+  {
+    "id": "FS/26/2649",
+    "title": "Factsheet: European Research Area Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2649",
+    "date": "2026-12-02",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "FS/26/2601",
+    "title": "Factsheet - Fusion Strategy Launch",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2601",
+    "date": "2026-12-02",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "QANDA/26/2650",
+    "title": "Questions and answers on the European Research Area Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2650",
+    "date": "2026-12-02",
+    "type": "Questions and answers",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2651",
+    "title": "Press remarks by Executive Vice-President Teresa Ribera, and Commissioners Dan Jørgensen and Ekaterina Zaharieva on the revision of the Energy Security framework and Fusion strategy",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2651",
+    "date": "2026-12-02",
+    "type": "Speech",
+    "speaker": "Executive Vice-President Teresa Ribera, and Commissioners Dan Jørgensen and Ekaterina Zaharieva",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2648",
+    "title": "Europe moves to make the Single Market for research and innovation a reality",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2648",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission proposed a European Research Area (ERA) Act to strengthen freedom of scientific research, reduce fragmentation across Europe's research and innovation ecosystem and make the EU more attractive to global talent"
+  },
+  {
+    "id": "IP/26/2614",
+    "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the EU regulation"
+  },
+  {
+    "id": "QANDA/26/2597",
+    "title": "Questions and answers on Energy security",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2597",
+    "date": "2026-12-02",
+    "type": "Questions and answers",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Why is the Commission putting forward a revision of the energy security framework?"
+  },
+  {
+    "id": "IP/26/2599",
+    "title": "Commission sets out EU path to develop fusion energy*",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission presented today the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union."
+  },
+  {
+    "id": "FS/26/2598",
+    "title": "Factsheet - Revision Energy Security",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2598",
+    "date": "2026-12-02",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2596",
+    "title": "Commission proposes revision to future-proof Europe's energy system",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596",
+    "date": "2026-12-02",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission presented today proposals to strengthen the European Union's energy security across gas, electricity and liquid fuels."
+  },
+  {
+    "id": "7c1cdd638f7c",
+    "title": "Fotos ' Foro de Inversiones y Negocios UE–Argentina 2026",
+    "link": "https://www.eeas.europa.eu/delegations/argentina/fotos-foro-de-inversiones-y-negocios-ue-argentina-2026_und_fr",
+    "date": "2026-12-02",
+    "type": "Autre",
+    "speaker": "EEAS / EU Delegation",
+    "source": "EEAS Direct Portal",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Fotos ' Foro de Inversiones y Negocios UE–Argentina 2026"
+  },
+  {
     "id": "SPEECH/26/2656",
     "title": "Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656",
@@ -310,6 +583,45 @@
       "Global / Multilateral"
     ],
     "summary": "Le Parlement européen approuve le paquet d’accords entre l’Union européenne et la Suisse"
+  },
+  {
+    "id": "SPEECH/26/2537",
+    "title": "Commissioner Tzitzikostas delivers a video address at Third Annual Forum on Transportation, Logistics and Freight Forwarding",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2537",
+    "date": "2026-12-01",
+    "type": "Speech",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2663",
+    "title": "Commissioner Roswall's speech at a meeting with the Committees on Environment, Nature and Spatial Planning; Foreign Policy, European Affairs and International Cooperation; and Economy, Labour, Social Economy, Science and Innovation of the Flemish Parliament",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2663",
+    "date": "2026-12-01",
+    "type": "Speech",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2661",
+    "title": "Commissioner Roswall's speech at an meeting with the Environment Committee of the Brussels Parliament",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2661",
+    "date": "2026-12-01",
+    "type": "Speech",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
   },
   {
     "id": "SPEECH/26/2633",
