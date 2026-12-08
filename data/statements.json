@@ -1,5 +1,96 @@
 [
   {
+    "id": "SPEECH/26/2737",
+    "title": "Executive Vice-President Teresa Ribera speech at the Charles River Associates Conference",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2737",
+    "date": "2026-12-08",
+    "type": "Speech",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "STATEMENT/26/2723",
+    "title": "Video message by President von der Leyen at the 2026 Agri-Food Days",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723",
+    "date": "2026-12-08",
+    "type": "Statement",
+    "speaker": "President von der Leyen",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2719",
+    "title": "EU funding for agri-food promotion supports a competitive and resilient EU agri-food sector",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2719",
+    "date": "2026-12-08",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission will allocate €167 million in 2027 to co-fund promotion measures for sustainable, high-quality EU agri-food products in the European Union and worldwide."
+  },
+  {
+    "id": "STATEMENT/26/2715",
+    "title": "Joint statement by High Representative Kallas and Commissioners Šuica and Lahbib on the second anniversary of the fall of the Assad regime",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2715",
+    "date": "2026-12-08",
+    "type": "Statement",
+    "speaker": "High Representative Kallas and Commissioners Šuica and Lahbib",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Two years ago, the Syrian people ended decades of oppression and opened a new chapter in their country's history. Today, we pay tribute to their courage, resilience and enduring aspirations for freedom, dignity and justice."
+  },
+  {
+    "id": "FS/26/2713",
+    "title": "Factsheet - Critical Raw Materials Acts Strategic Projects in third countries and OCTs 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2713",
+    "date": "2026-12-08",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2712",
+    "title": "Commission advances supply diversification through 19 new strategic projects for strategic raw materials in third countries and Overseas Countries and Territories",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712",
+    "date": "2026-12-08",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The EU's critical raw materials policy reached a new milestone today, with the European Commission selecting 19 strategic projects in third countries and overseas countries and territories (OCTs)."
+  },
+  {
+    "id": "IP/26/2704",
+    "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+    "date": "2026-12-08",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure)."
+  },
+  {
     "id": "SPEECH/26/2710",
     "title": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
@@ -141,6 +232,19 @@
       "Global / Multilateral"
     ],
     "summary": "EUAM RCA et UNPOL : une coopération au service du renforcement des institutions de sécurité en Centrafrique"
+  },
+  {
+    "id": "STATEMENT/26/2722",
+    "title": "Message vidéo de la présidente von der Leyen lors de la conférence annuelle de l'Institut Jacques Delors",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2722",
+    "date": "2026-12-07",
+    "type": "Statement",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
   },
   {
     "id": "SPEECH/26/2702",
