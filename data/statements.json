@@ -1,5 +1,109 @@
 [
   {
+    "id": "MEX/26/2800",
+    "title": "Daily News 10 / 12 / 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
+    "date": "2026-12-10",
+    "type": "Daily news",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2797",
+    "title": "Remarks by Executive Vice-President Séjourné on the European Product Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2797",
+    "date": "2026-12-10",
+    "type": "Speech",
+    "speaker": "Executive Vice-President Séjourné",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2481",
+    "title": "Commission welcomes political agreement laying foundation for a digital euro while safeguarding the use of cash",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+    "date": "2026-12-10",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission welcomes the political agreement reached today by the European Parliament and the Council on the establishment of a framework for a digital euro and on the legal tender of cash. These two legislative initiatives will"
+  },
+  {
+    "id": "QANDA/26/2739",
+    "title": "Questions and answers on the European Product Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+    "date": "2026-12-10",
+    "type": "Questions and answers",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2726",
+    "title": "Landmark agreement on military mobility boosts EU defence readiness",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+    "date": "2026-12-10",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Europe's ability to deter aggression and respond to crises depends on timely and credible preparedness. The Commission welcomes today's political agreement by the European Parliament and the Council on the Military Mobility Regulation."
+  },
+  {
+    "id": "FS/26/2786",
+    "title": "Factsheet - European Product Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2786",
+    "date": "2026-12-10",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2738",
+    "title": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738",
+    "date": "2026-12-10",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission adopted its proposal for a European Product Act. The Act will strengthen enforcement to prevent unsafe and non-compliant products from reaching EU markets, including those sold online."
+  },
+  {
+    "id": "260b884d499c",
+    "title": "Journée des droits de l’Homme : déclaration de la Haute représentante au nom de l’Union européenne",
+    "link": "https://www.eeas.europa.eu/delegations/gabon/journee-des-droits-de-lhomme-declaration-de-la-haute-representante-au-nom-de-lunion-europeenne_fr",
+    "date": "2026-12-10",
+    "type": "Communiqué de presse",
+    "speaker": "EEAS / EU Delegation",
+    "source": "EEAS Direct Portal",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Journée des droits de l’Homme : déclaration de la Haute représentante au nom de l’Union européenne"
+  },
+  {
     "id": "SPEECH/26/2794",
     "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
@@ -471,6 +575,19 @@
     "id": "SPEECH/26/2783",
     "title": "Speech of Commissioner McGrath at the Defence and Democracy Dialogue hosted by the Centre for the Study of Democracy",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2783",
+    "date": "2026-12-08",
+    "type": "Speech",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2764",
+    "title": "Commissioner Šuica addresses the Eurochanukah celebration at the European Commission",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2764",
     "date": "2026-12-08",
     "type": "Speech",
     "speaker": "European Commission",
