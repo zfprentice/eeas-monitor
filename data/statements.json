@@ -1,5 +1,31 @@
 [
   {
+    "id": "SPEECH/26/2850",
+    "title": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
+    "date": "2026-12-16",
+    "type": "Speech",
+    "speaker": "Commissioner Serafin",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2848",
+    "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
+    "date": "2026-12-16",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission has adopted the first list of non-OECD countries authorised to receive certain non-hazardous waste from the EU after May 2027."
+  },
+  {
     "id": "SPEECH/26/2841",
     "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
@@ -193,6 +219,19 @@
       "Global / Multilateral"
     ],
     "summary": "L’Union européenne et le CNRS signent un Contrat de subvention  de mobilité de recherche"
+  },
+  {
+    "id": "ede0a2f76b2a",
+    "title": "A new age for Canada and the European Union: op-ed by Ambassador Geneviève Tuts in the Financial Post",
+    "link": "https://financialpost.com/opinion/a-new-age-for-canada-and-the-european-union/",
+    "date": "2026-12-15",
+    "type": "Tribune",
+    "speaker": "EEAS / EU Delegation",
+    "source": "EEAS Direct Portal",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "A new age for Canada and the European Union: op-ed by Ambassador Geneviève Tuts in the Financial Post"
   },
   {
     "id": "READ/26/2818",
