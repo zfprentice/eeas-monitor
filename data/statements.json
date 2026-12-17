@@ -1,5 +1,148 @@
 [
   {
+    "id": "MEX/26/2873",
+    "title": "Daily News 17 / 12 / 2026",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
+    "date": "2026-12-17",
+    "type": "Daily news",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "FS/26/2872",
+    "title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872",
+    "date": "2026-12-17",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "FS/26/2871",
+    "title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871",
+    "date": "2026-12-17",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "FS/26/2870",
+    "title": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870",
+    "date": "2026-12-17",
+    "type": "Factsheet",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2869",
+    "title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
+    "date": "2026-12-17",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027."
+  },
+  {
+    "id": "QANDA/26/2868",
+    "title": "Questions and Answers on the 22nd package of sanctions against Russia",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+    "date": "2026-12-17",
+    "type": "Questions and answers",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Eastern Europe & Caucasus"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "IP/26/2867",
+    "title": "EU adopts 22nd package of sanctions against Russia",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+    "date": "2026-12-17",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Eastern Europe & Caucasus"
+    ],
+    "summary": "The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia."
+  },
+  {
+    "id": "JP/26/2862",
+    "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+    "date": "2026-12-17",
+    "type": "Joint press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund."
+  },
+  {
+    "id": "IP/26/2860",
+    "title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860",
+    "date": "2026-12-17",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Eastern Europe & Caucasus"
+    ],
+    "summary": "Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of aggression. This a"
+  },
+  {
+    "id": "IP/26/2854",
+    "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "date": "2026-12-17",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": "Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults."
+  },
+  {
+    "id": "IP/26/2866",
+    "title": "Eurobarometer shows that Europeans rely on EU for stability and solutions, whilst concerns about the cost of living remain",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2866",
+    "date": "2026-12-17",
+    "type": "Press release",
+    "speaker": "European Commission",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Eastern Europe & Caucasus"
+    ],
+    "summary": "According to the latest Standard Eurobarometer survey, the overwhelming majority of Europeans see the EU as a place of stability in a troubled world. At the same time, more than seven out of ten believe their country has benefited from EU m"
+  },
+  {
     "id": "SPEECH/26/2850",
     "title": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
@@ -557,6 +700,32 @@
       "Global / Multilateral"
     ],
     "summary": "A new age for Canada and the European Union: op-ed by Ambassador Geneviève Tuts in the Financial Post"
+  },
+  {
+    "id": "SPEECH/26/2878",
+    "title": "Keynote Speech by Commissioner Šuica at the European Parliament DMED Delegation Meeting",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2878",
+    "date": "2026-12-15",
+    "type": "Speech",
+    "speaker": "Commissioner Šuica",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
+  },
+  {
+    "id": "SPEECH/26/2875",
+    "title": "Video-message by Commissioner Šuica at the Conference “Noi, il Mediterraneo”",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2875",
+    "date": "2026-12-15",
+    "type": "Speech",
+    "speaker": "Commissioner Šuica",
+    "source": "Commission PressCorner (HQ)",
+    "regions": [
+      "Global / Multilateral"
+    ],
+    "summary": ""
   },
   {
     "id": "READ/26/2818",
